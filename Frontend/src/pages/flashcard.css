@@ -1,0 +1,347 @@
+.flashcard-page-pro {
+  margin-top: 72px;
+  padding: 50px 2rem;
+  background-color: var(--bg-dark);
+  min-height: calc(100vh - 72px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.page-header {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  border-bottom: 3px solid var(--border-color); 
+  padding-bottom: 20px;
+}
+
+.header-left h2 {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #fff;
+  margin: 0;
+  letter-spacing: -1px;
+}
+
+.btn-back-manual {
+  background: none;
+  border: none;
+  color: #64748b;
+  font-weight: 800;
+  font-size: 0.8rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  transition: 0.2s;
+}
+
+.btn-back-manual:hover { color: var(--accent); }
+
+.view-switcher {
+  display: flex;
+  gap: 10px;
+  background: #111827;
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid var(--border-color);
+}
+
+.switch-btn {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.2s;
+}
+
+.switch-btn.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.study-focus-area {
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+}
+
+.main-card {
+  width: 100%;
+  height: 450px;
+  perspective: 2000px;
+  cursor: pointer;
+  position: relative;
+  margin-bottom: 50px;
+}
+
+.card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: 4px; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+}
+
+.side-label {
+  position: absolute;
+  top: 25px;
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: #475569;
+}
+.side-label .phonetic{
+  color: #ffffff;
+  font-size: 1.5rem;
+}
+.card-face.front h3 {
+  font-size: 4.5rem;
+  font-weight: 900;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+
+.card-face.back {
+  background: #111827;
+  border-color: var(--accent);
+}
+
+.card-face.back h3 {
+  font-size: 3.5rem;
+  color: var(--accent);
+  font-weight: 900;
+}
+
+.example-section {
+  margin-top: 30px;
+  border-top: 1px solid #334155;
+  padding-top: 20px;
+  width: 80%;
+}
+
+.example-section p {
+  color: #cbd5e1;
+  font-style: italic;
+  font-size: 1.1rem;
+}
+.example-section strong{
+  color: #ffffff;
+}
+
+.study-controls-pro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.nav-btn {
+  background: #1e293b;
+  color: #fff;
+  border: 1px solid #334155;
+  padding: 14px 35px;
+  border-radius: 4px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.nav-btn:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: #273549;
+}
+
+.idx-indicator {
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: #fff;
+}
+
+.card-grid-container {
+  width: 100%;
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.mini-card-pro {
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 4px; 
+  padding: 25px;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: 0.2s;
+}
+
+.mini-card-pro:hover {
+  border-color: var(--accent);
+  transform: translateY(-5px);
+}
+
+.mini-top h4 {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: #fff;
+  margin: 0;
+}
+.mini-top p{
+  color: #ffffff;
+}
+
+.mini-bottom {
+  border-top: 1px solid #1e293b;
+  padding-top: 10px;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.btn-generate-ai {
+  background: #111827;
+  color: #fff;
+ border: 1px solid var(--border-color);
+  padding: 10px 20px;
+  border-radius: 4px; 
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.2s;
+}
+
+.btn-generate-ai:hover:not(:disabled) {
+  background: var(--accent);
+  transform: translateY(-2px);
+}
+
+.btn-generate-ai:disabled {
+  background: #475569;
+  cursor: not-allowed;
+}
+
+.phonetic-text {
+  color: #ffffff !important;
+  font-size: 1.5rem !important;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.mini-verb {
+  color: #94a3b8;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.spinner-pro {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.toast-container {
+  position: fixed;
+  top: 30px;
+  right: 0px;
+  z-index: 9999;
+  animation: slideIn 0.3s cubic-bezier(0.18, 0.89, 0.32, 1.28);
+  align-items: flex-end; 
+  pointer-events: none;
+}
+
+.toast-msg {
+  background: #064e3b;
+  color: #ecfdf5;
+  padding: 14px 28px;
+  border-left: 5px solid #10b981; 
+  border-radius: 4px; 
+  font-weight: 900;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.toast-msg.error {
+  background: #4c0519;
+  color: #fff1f2;
+  border-left-color: #f43f5e;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(50%); }
+  to { transform: translateX(0); }
+}
+
+
+.phonetic-text {
+  color: #ffffff !important;
+  font-size: 1.8rem !important;
+  font-weight: 700;
+  margin-top: 15px;
+  letter-spacing: 1px;
+}
+
+.btn-generate-ai, .nav-btn, .mini-card-pro, .card-face, .switch-btn {
+  border-radius: 4px !important;
+}
+
+
+
+.btn-generate-ai:hover:not(:disabled) {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+.card-status-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 10;
+}
+
+/* Thẻ đã học xong trong Grid */
+.mini-card-pro.mini-done {
+  border: 1.5px solid #10b981;
+  background: rgba(16, 185, 129, 0.05);
+}
+
+.mini-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.deck-stats {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 5px 15px;
+  border-radius: 2px;
+  font-size: 1rem;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+}

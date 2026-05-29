@@ -1,0 +1,175 @@
+/* --- CONTENT MANAGEMENT UI PREMIUM (FIXED & SYNCED) --- */
+
+.admin-view-container {
+  background-color: var(--bg-dark) !important; /* Dùng biến mặc định */
+  min-height: 100vh;
+  width: 100%;
+  padding: 60px 20px;
+  color: var(--text-main);
+  /* FIX: Ép font chữ theo hệ thống Dashboard */
+
+}
+
+.admin-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header & Filter */
+.admin-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 30px;
+}
+
+/* FIX: Style tiêu đề h1 dùng font Heading mặc định */
+.title-area h1 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  /* Giữ hiệu ứng Gradient mượt mà */
+  background: linear-gradient(to right, #fff, var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.title-area p {
+
+  color: var(--text-dim);
+  font-size: 1.2rem;
+  margin-top: 4px;
+}
+
+
+
+.custom-select {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: 0.3s;
+}
+
+.custom-select:hover {
+  border-color: var(--accent);
+}
+
+.custom-select select {
+  background: transparent;
+  border: none;
+  color: var(--text-main);
+  outline: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+/* Decks Grid */
+.decks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.deck-admin-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 4px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.deck-admin-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.deck-card-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.status-pill {
+  font-family: var(--sans);
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  background: rgba(30, 41, 59, 0.5);
+  border: 1px solid var(--border-color);
+  border-radius: 2px;
+}
+
+.status-pill.public { color: var(--success); border-color: var(--success); }
+
+.deck-card-body h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  line-height: 1.4;
+  color: var(--text-white-primary);
+}
+
+.card-count-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: var(--accent);
+  font-weight: 700;
+  margin-top: 12px;
+  background: var(--accent-low);
+  padding: 4px 10px;
+}
+
+/* Footer Card */
+.deck-card-footer {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn-view {
+  color: var(--text-main);
+  background: transparent;
+  border: none;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: 0.2s;
+}
+
+.btn-view:hover { color: var(--accent); }
+
+.btn-delete {
+  color: var(--text-dim);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+  padding: 6px;
+}
+
+.btn-delete:hover { 
+  color: var(--error); 
+  background: rgba(239, 68, 68, 0.1);
+}

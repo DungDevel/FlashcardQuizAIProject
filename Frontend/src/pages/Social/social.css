@@ -1,0 +1,177 @@
+.social-container {
+  margin-top:5rem;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #f8fafc;
+}
+
+/* Create Post Card */
+.create-post-card {
+    margin-top: 5rem;
+  background: #1e293b;
+
+  padding: 20px;
+  margin-bottom: 24px;
+  border: 1px solid #334155;
+}
+
+.create-header {
+  display: flex;
+  gap: 12px;
+}
+
+.create-header textarea {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: white;
+  resize: none;
+  font-size: 16px;
+  outline: none;
+  min-height: 60px;
+}
+
+.create-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  border-top: 1px solid #334155;
+  padding-top: 15px;
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, #a855f7 0%, #7e22ce 100%);
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.btn-secondary {
+  background: #334155;
+  color: #cbd5e1;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Post Card */
+.post-card {
+  background: #1e293b;
+
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #334155;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.post-info {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.avatar-small {
+  width: 40px;
+  height: 40px;
+  background: #a855f7;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.post-info h4 { margin: 0; font-size: 15px; }
+.post-info span { font-size: 12px; color: #94a3b8; }
+
+.post-content p {
+  line-height: 1.6;
+  color: #e2e8f0;
+}
+
+.post-img {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+.post-stats {
+  padding: 10px 0;
+  border-bottom: 1px solid #334155;
+  font-size: 13px;
+  color: #94a3b8;
+  display: flex;
+  gap: 15px;
+}
+
+.post-actions {
+  display: flex;
+  gap: 10px;
+  padding-top: 10px;
+}
+
+.action-btn {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  padding: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: 0.2s;
+  border-radius: 4px;
+}
+
+.action-btn.active { color: #f43f5e; }
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.delete-btn:hover { color: #ef4444; }
+
+/* Comments */
+.comments-section {
+  margin-top: 15px;
+  background: #0f172a;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.comment-input input {
+  width: 100%;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 20px;
+  padding: 8px 15px;
+  color: white;
+  outline: none;
+}
+
+.comment-item {
+  font-size: 14px;
+  margin-top: 10px;
+  padding: 5px 0;
+  border-bottom: 1px solid #1e293b;
+}

@@ -1,0 +1,48 @@
+/* Đảm bảo nền tối sâu cho toàn bộ trang */
+.dashboard-wrapper {
+  background-color: #050b14;
+  min-height: 100vh;
+}
+
+/* Stat Card phải có màu nền khác với background chính */
+.stat-card-pro {
+  background: #0f172a; /* Màu xanh đen đặc trưng của SEFCA */
+  border: 1px solid #1e293b;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: 0.3s ease;
+}
+
+.stat-card-pro:hover {
+  border-color: #a855f7;
+  transform: translateY(-4px);
+}
+
+.value-text {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #f8fafc;
+  margin: 8px 0;
+}
+
+.label-text {
+  font-size: 0.75rem;
+  color: #64748b;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Animation mượt mà khi load trang */
+.animate-in {
+  animation: fadeIn 0.5s ease-out;
+}
+.recharts-text .recharts-cartesian-axis-tick-value tspan{
+  font-size: 1rem;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
